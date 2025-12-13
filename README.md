@@ -13,9 +13,10 @@ This repository contains the notebook and datasets required to analyze and visua
 /
 │Urban-Sprawl-Impact-On_Biodiversity-in-Maricopa-County
 ├── README.md
-├── data/
-│     └── sprawl.jpg
-│     └── tl_2024_04_cousub (ARIZONA Shapefile)
+├──.gitignore 
+├────  data/
+│       └── sprawl.jpg
+│       └── tl_2024_04_cousub (ARIZONA Shapefile)
 └── BIIAnalysis.ipynb
 
 ## Data Access
